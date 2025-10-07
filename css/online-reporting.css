@@ -1,0 +1,9 @@
+.online-reporting-wrapper {
+  margin-top: 20px;
+}
+.online-reporting-wrapper a {
+  color: var(--main-blue);
+}
+.online-reporting-wrapper p {
+  line-height: 25px;
+}

@@ -1,0 +1,39 @@
+.faq-links-wrapper button {
+  width: 100%;
+  text-align: left;
+}
+.faq-links-wrapper button a {
+  font-size: 22px;
+  display: block;
+  line-height: 32px;
+  padding: 13px 24px;
+  border-bottom: 1px solid var(--border-color);
+  width: 100%;
+}
+.faq-links-wrapper button a:hover {
+  color: var(--main-blue);
+  font-weight: 600;
+  text-decoration-line: underline;
+  background-color: var(--hover-main-color);
+}
+@media (max-width: 1600px) {
+  .faq-links-wrapper button a {
+    font-size: 20px;
+    line-height: 25px;
+    padding: 13px;
+  }
+}
+@media (max-width: 992px) {
+  .faq-links-wrapper button a {
+    font-size: 17px;
+    line-height: 20px;
+    padding: 13px;
+  }
+}
+@media (max-width: 786px) {
+  .faq-links-wrapper button a {
+    font-size: 13px;
+    line-height: 20px;
+    padding: 10px;
+  }
+}

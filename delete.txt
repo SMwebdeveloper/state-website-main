@@ -1,0 +1,8 @@
+sddsa dasd asd asd asd asd asd
+
+
+1. empty section korib chiqish kerak  ===ok
+2. sidebarni test qilish kerak ===ok
+3. data-element ===ok
+4. messenger-table page => tab ===ok
+5. register-search-table page => tab ===ok

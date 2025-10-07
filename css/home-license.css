@@ -1,0 +1,111 @@
+.home-licence-wrapper {
+  padding: 16px 240px 80px 240px;
+  position: relative;
+}
+.home-licence-wrapper p {
+  font-size: 18px;
+  line-height: 24px;
+  margin-top: 24px;
+}
+.home-licence-wrapper p:first-child {
+  margin-top: 0px;
+}
+.home-licence-save-wrapper-last-inner button {
+  cursor: pointer;
+}
+.home-licence-save-wrapper:first-child {
+  background-color: var(--custom-gray-second);
+  padding: 10px 12px;
+}
+.home-licence-save-box {
+  margin-top: 50px;
+}
+.home-licence-save-wrapper,
+.home-licence-save-wrapper:first-child {
+  display: grid;
+  grid-template-columns: 80% 20%;
+  align-items: center;
+  border-top: 1px solid var(--border-color);
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+}
+.home-licence-save-wrapper:last-child {
+  border-bottom: 1px solid var(--border-color);
+}
+.home-licence-save-wrapper-first-inner {
+  padding: 10px 12px;
+}
+.home-licence-save-wrapper-last-inner {
+  border-left: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.home-page-title-wrapper h1 {
+  text-align: left;
+}
+.home-page-title-wrapper p {
+  color: var(--white);
+}
+
+@media (max-width: 1600px) {
+  .home-licence-wrapper {
+    padding: 15px 150px 50px 150px;
+  }
+}
+@media (max-width: 1400px) {
+  .home-licence-wrapper {
+    padding: 15px 100px 50px 100px;
+  }
+}
+@media (max-width: 1200px) {
+  .home-licence-wrapper {
+    padding: 15px 50px 30px 50px;
+  }
+}
+@media (max-width: 786px) {
+  .home-licence-save-wrapper,
+  .home-licence-save-wrapper:first-child {
+    display: flex;
+    grid-template-columns: initial;
+    flex-direction: column;
+    border-bottom: 1px solid var(--border-color);
+    margin-top: 20px;
+  }
+  .home-licence-save-wrapper:nth-child(2) {
+    margin-top: 0px;
+  }
+  .home-licence-save-wrapper-last-inner button {
+    margin: 20px 0px;
+  }
+  .home-licence-save-wrapper-last-inner {
+    border-left: none;
+  }
+  .home-licence-save-wrapper {
+    text-align: center;
+  }
+}
+@media (max-width: 576px) {
+  .home-page-title-wrapper h1 {
+    font-size: 22px;
+    line-height: 26px;
+  }
+  .home-licence-wrapper {
+    padding: 10px 30px 20px 30px;
+  }
+  .home-licence-wrapper p {
+    font-size: 13px;
+    line-height: 20px;
+    margin-top: 10px;
+  }
+  .home-licence-save-box {
+    margin-top: 30px;
+  }
+}
+@media (max-width: 400px) {
+  .home-licence-wrapper {
+    padding: 10px 15px 20px 15px;
+  }
+}

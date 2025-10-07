@@ -1,0 +1,9 @@
+.news-page-content-wrapper-inner {
+  padding-top: 16px;
+  padding-left: 24px;
+}
+.news-page-content-wrapper-inner img {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+}

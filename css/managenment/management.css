@@ -1,0 +1,209 @@
+.news-page-content-wrapper-inner {
+  padding-top: 16px;
+  padding-left: 24px;
+  width: 100%;
+}
+.news-page-content-wrapper-inner-card {
+  border: 1px solid var(--border-color);
+  padding: 32px;
+  border-radius: 4px;
+  width: 100%;
+}
+.news-page-content-wrapper-inner-card-inner {
+  display: flex;
+  justify-content: space-between;
+}
+.management-avatar {
+  width: 160px;
+  object-fit: cover;
+  height: 210px;
+}
+.management-position {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.04em;
+  color: var(--text-color-custom);
+}
+.management-position-full-name {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 36px;
+  color: var(--main-blue);
+  margin-top: 12px;
+}
+.management-phone-data {
+  display: flex;
+  align-items: center;
+  margin-top: 22px;
+}
+.management-faks-data {
+  margin-top: 12px;
+}
+.management-bio-wrapper {
+  display: flex;
+  margin-top: 18px;
+}
+.management-bio-wrapper button {
+  padding: 10px 24px;
+  background-color: var(--main-blue);
+  color: var(--white);
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+}
+.management-bio-wrapper input {
+  margin-left: 16px;
+  border: 1px solid var(--gray-custom);
+  border-radius: 4px;
+  width: 144px;
+  padding: 10px 10px 10px 24px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-color-custom);
+}
+.management-bio-wrapper input::placeholder {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-color-custom);
+}
+.management-phone-data p:first-child {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--gray-custom);
+}
+.management-phone-data p:last-child {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--text-color-custom);
+  margin-left: 4px;
+}
+.management_e-mail-wrapper {
+  margin-top: 80px;
+}
+.management_e-mail-date {
+  margin-top: 12px;
+}
+.biography-wrapper {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+.biography-btn-active {
+  background-color: transparent !important;
+  color: var(--black);
+  border: 1px solid var(--gray-custom);
+  color: var(--text-color-custom) !important;
+}
+.biography-wrapper h4 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 36px;
+  color: var(--gray-custom);
+  margin-top: 40px;
+  margin-bottom: 16px;
+}
+.biography-wrapper p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  margin-top: 15px;
+}
+
+@media (max-width: 1778px) {
+  .management-avatar {
+    width: 140px;
+    height: 187px;
+  }
+  .management-phone-data {
+    margin-top: 12px;
+  }
+  .management-position-full-name {
+    font-size: 22px;
+    line-height: 25px;
+  }
+  .management-bio-wrapper button {
+    padding: 6px 17px;
+    border-radius: 3px;
+    font-size: 13px;
+    line-height: 15px;
+  }
+  .management-bio-wrapper input {
+    margin-left: 12px;
+    border-radius: 3px;
+    padding: 5px 5px 5px 19px;
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 16px;
+  }
+}
+@media (max-width: 1698px) {
+  .management-avatar {
+    width: 131px;
+    height: 160px;
+  }
+  .management-wr-code-wrapper img {
+    width: 120px;
+  }
+  .news-page-content-wrapper-inner-card {
+    padding: 20px;
+  }
+}
+@media (max-width: 1649px) {
+  .management-avatar {
+    width: 108px;
+    height: 140px;
+  }
+  .management-wr-code-wrapper img {
+    width: 95px;
+  }
+}
+@media (max-width: 1320px) {
+  .management_e-mail-wrapper_open-close,
+  .management_e-mail-wrapper_inner {
+    flex-direction: column;
+  }
+  .management_e-mail-wrapper {
+    margin-top: 0;
+  }
+}
+@media (max-width: 1086px) {
+  .management-position-full-name {
+    font-size: 18px;
+    line-height: 20px;
+  }
+  .management-bio-wrapper input {
+    width: 120px;
+  }
+  .news-page-content-wrapper-inner-card-inner p {
+    font-size: 14px !important;
+    line-height: 20px !important;
+  }
+}
+@media (max-width: 992px) {
+  .news-page-content-wrapper-inner {
+    padding-left: 0px;
+  }
+}
+@media (max-width: 786px) {
+  .news-page-content-wrapper-inner-card-inner {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .news-page-content-wrapper-inner-card-inner p,
+  .news-page-content-wrapper-inner-card-inner h5,
+  .news-page-content-wrapper-inner-card-inner h4 {
+    text-align: center;
+  }
+  .management-avatar,
+  .management-wr-code-wrapper img {
+    width: initial;
+  }
+  .biography-wrapper h4 {
+    text-align: center;
+  }
+}

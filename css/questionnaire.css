@@ -1,0 +1,252 @@
+.news-page-content-wrapper-inner {
+  padding-top: 16px;
+  padding-left: 24px;
+}
+.questionnaire-item {
+  padding: 24px;
+  border: 1px solid var(--border-color);
+  margin-top: 24px;
+}
+.questionnaire-item:first-child {
+  margin-top: 0px;
+}
+.questionnaire-item p {
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 16px;
+}
+.interview-radio {
+  margin: 0.5rem;
+}
+.interview-radio input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+}
+.interview-radio input[type="radio"] + .radio-label:before {
+  content: "";
+  background: #f4f4f4;
+  border-radius: 100%;
+  border: 1px solid #b4b4b4;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  position: relative;
+  top: -0.2em;
+  margin-right: 1em;
+  vertical-align: top;
+  cursor: pointer;
+  text-align: center;
+  transition: all 250ms ease;
+  margin-top: 4px;
+}
+.interview-radio label {
+  font-size: 18px;
+  line-height: 24px;
+  color: var(--language-unactive-color);
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+.interview-radio input[type="radio"]:checked ~ label {
+  font-size: 18px;
+  line-height: 24px;
+  color: var(--main-blue);
+  text-decoration: none;
+}
+.interview-radio input[type="radio"]:checked + .radio-label:before {
+  background-color: var(--main-blue);
+  box-shadow: inset 0 0 0 4px #f4f4f4;
+  margin-top: 4px;
+}
+.interview-radio input[type="radio"]:focus + .radio-label:before {
+  outline: none;
+  background-color: var(--main-blue);
+}
+.interview-radio input[type="radio"]:disabled + .radio-label:before {
+  box-shadow: inset 0 0 0 4px #f4f4f4;
+  border-color: #b4b4b4;
+  background: #b4b4b4;
+}
+.interview-radio input[type="radio"] + .radio-label:empty:before {
+  margin-right: 0;
+}
+
+.questionnaire-checkbox-wrapper {
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  font-size: 18px;
+  line-height: 24px;
+  color: var(--language-unactive-color);
+}
+
+/* Hide the browser's default checkbox */
+.questionnaire-checkbox-wrapper input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+/* Create a custom checkbox */
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 24px;
+  width: 24px;
+  background-color: #eee;
+}
+
+/* When the checkbox is checked, add a blue background */
+.questionnaire-checkbox-wrapper input:checked ~ .checkmark {
+  background-color: var(--main-blue);
+}
+.questionnaire-checkbox-wrapper input:checked ~ .label-custom {
+  color: var(--main-blue);
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+/* Show the checkmark when checked */
+.questionnaire-checkbox-wrapper input:checked ~ .checkmark:after {
+  display: block;
+}
+
+/* Style the checkmark/indicator */
+.questionnaire-checkbox-wrapper .checkmark:after {
+  left: 9px;
+  top: 4px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+.questionnaire-checkbox-quiz {
+  border: 1px solid var(--border-color);
+  padding: 24px;
+  margin-top: 24px;
+}
+.questionnaire-checkbox-quiz p {
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 16px;
+}
+.text-area-text {
+  font-size: 18px;
+  line-height: 24px;
+  width: 318px;
+  margin-top: 32px;
+}
+.text-area-input {
+  border: 1px solid var(--border-color);
+  outline: none;
+  height: 168px;
+  width: 100%;
+  padding: 16px 24px;
+  resize: none;
+  margin-top: 16px;
+}
+.text-area-input::placeholder {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--language-unactive-color);
+}
+.questionnaire-submit-wrapper button {
+  padding: 14px 59px;
+  font-size: 14px;
+  line-height: 20px;
+  background: var(--main-blue);
+  border-radius: 4px;
+  color: var(--white);
+  margin-top: 30px;
+}
+.text-area-input {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (max-width: 992px) {
+  .news-page-content-wrapper-inner {
+    padding-left: 0;
+  }
+}
+@media (max-width: 786px) {
+  .questionnaire-item p {
+    font-size: 15px;
+    line-height: 20px;
+  }
+  .interview-radio input[type="radio"]:checked ~ label {
+    font-size: 15px;
+    line-height: 20px;
+  }
+  .interview-radio label {
+    font-size: 15px;
+    line-height: 20px;
+  }
+  .questionnaire-checkbox-quiz p {
+    font-size: 15px;
+    line-height: 20px;
+    margin-bottom: 16px;
+  }
+  .questionnaire-checkbox-wrapper {
+    padding-left: 35px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    line-height: 20px;
+  }
+  .checkmark {
+    height: 20px;
+    margin-top: 3px;
+    width: 20px;
+  }
+  .questionnaire-checkbox-wrapper .checkmark:after {
+    left: 7px;
+    top: 2px;
+  }
+  .text-area-text {
+    margin-top: 20px;
+  }
+  .text-area-input {
+    padding: 16px;
+  }
+  .text-area-input::placeholder {
+    font-size: 16px;
+    line-height: 20px;
+  }
+}
+@media (max-width: 400px) {
+  .questionnaire-item p {
+    font-size: 14px;
+    line-height: 23px;
+  }
+  .interview-radio label {
+    font-size: 14px;
+    line-height: 23px;
+  }
+  .interview-radio input[type="radio"] + .radio-label:before {
+    width: 17px;
+    height: 17px;
+  }
+  .text-area-text {
+    width: initial;
+  }
+  .questionnaire-submit-wrapper button {
+    width: 100%;
+  }
+}

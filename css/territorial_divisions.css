@@ -1,0 +1,64 @@
+.news-page-content-wrapper-inner {
+  padding-left: 24px;
+  padding-top: 16px;
+}
+.territorial-card {
+  padding: 32px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  margin-top: 24px;
+}
+.territorial-card:first-child {
+  margin-top: 0px;
+}
+.territorial-card:hover {
+  border: 1px solid var(--main-blue);
+}
+.territorial-card h6 {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.04em;
+  color: var(--text-color-custom);
+}
+.territorial-card h4 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 36px;
+  color: var(--main-blue);
+  margin-top: 12px;
+}
+.territorial-card p {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--text-color-custom);
+}
+.territorial-card-contact {
+  display: flex;
+  align-items: center;
+}
+.territorial-card-contact-phone {
+  margin-top: 6px;
+  margin-bottom: 12px;
+}
+.territorial-card-contact p:nth-child(1) {
+  color: var(--gray-custom);
+}
+.territorial-card-contact p:nth-child(2) {
+  margin-left: 4px;
+}
+@media (max-width: 992px) {
+  .news-page-content-wrapper-inner {
+    padding-left: 0px;
+  }
+}
+@media (max-width: 576px) {
+  .territorial-card-contact {
+    flex-direction: column;
+  }
+  .territorial-card h6,
+  .territorial-card p,
+  .territorial-card h4 {
+    text-align: center;
+  }
+}

@@ -1,0 +1,53 @@
+.table-save-doc-wrapper-box table {
+  overflow-x: auto;
+  position: relative;
+}
+.table-save-doc-wrapper-box table,
+tr,
+td,
+th {
+  border: 1px solid var(--border-color);
+}
+.table-save-doc-wrapper-box table {
+  border-top: none;
+  border-left: none;
+}
+
+.table-save-doc-wrapper-box table tr td:nth-child(odd) p {
+  padding-left: 24px;
+  padding-right: 24px;
+  font-size: 18px;
+  line-height: 24px;
+}
+.table-save-doc-wrapper-box table tr td:nth-child(even) div {
+  padding: 20px 88px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.table-save-doc-wrapper-box table tr td:nth-child(even) div p {
+  text-align: center;
+  margin-top: 16px;
+}
+.table-save-doc-wrapper-box table tr td:nth-child(even) div:last-child {
+  border-top: 1px solid var(--border-color);
+}
+.home-two-tab-doc-name {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+@media (max-width: 992px) {
+  .gmp-grid-system-last-inner {
+    margin-top: 20px;
+  }
+  .table-save-doc-wrapper-box table tr {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: none;
+  }
+  .home-two-tab-doc-name {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,49 @@
+.news-page-content-wrapper-inner {
+  width: 100%;
+}
+.departaments-links-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.departaments-links-wrapper button {
+  font-size: 22px;
+  line-height: 32px;
+  padding: 12px 0px 15px 24px;
+  border-bottom: 1px solid var(--border-color);
+  width: 100%;
+  text-align: left;
+}
+.departaments-links-wrapper button:hover a {
+  text-decoration-line: underline;
+  color: var(--main-blue);
+  font-weight: 600;
+}
+.departaments-links-wrapper button:hover {
+  background-color: var(--hover-main-color);
+}
+@media (max-width: 1600px) {
+  .departaments-links-wrapper button {
+    font-size: 18px;
+    line-height: 33px;
+    padding: 12px 0px 15px 24px;
+    border-bottom: 1px solid var(--border-color);
+    width: 100%;
+    text-align: left;
+  }
+}
+@media (max-width: 992px) {
+  .departaments-links-wrapper ul li {
+    list-style: outside;
+  }
+  .departaments-links-wrapper {
+    margin-left: 20px;
+    padding-right: 20px;
+  }
+}
+@media (max-width: 500px) {
+  .departaments-links-wrapper button {
+    font-size: 18px;
+    line-height: 26px;
+  }
+}

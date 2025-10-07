@@ -1,0 +1,19 @@
+.messenger-pagination-wrapper-inner {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+}
+.messenger-pagination-wrapper-inner button {
+  font-size: 18px;
+  line-height: 24px;
+  color: var(--language-unactive-color);
+  padding: 8px 15px;
+}
+.messenger-pagination-wrapper-inner button:first-child {
+  margin-left: 0;
+}
+.table-pagination-active-style {
+  color: var(--main-blue) !important;
+  border: 1px solid var(--main-blue);
+  border-radius: 4px;
+}
